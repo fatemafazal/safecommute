@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Outer soft glow ring (light red) -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FFEBEE" />
+            <size
+                android:width="220dp"
+                android:height="220dp" />
+        </shape>
+    </item>
+    
+    <!-- Inner red ring -->
+    <item
+        android:top="10dp"
+        android:bottom="10dp"
+        android:left="10dp"
+        android:right="10dp">
+        <shape android:shape="oval">
+            <solid android:color="#E53935" />
+            <stroke
+                android:width="2dp"
+                android:color="#C62828" />
+        </shape>
+    </item>
+    
+    <!-- Solid red center circle -->
+    <item
+        android:top="20dp"
+        android:bottom="20dp"
+        android:left="20dp"
+        android:right="20dp">
+        <shape android:shape="oval">
+            <solid android:color="#E53935" />
+        </shape>
+    </item>
+    
+</layer-list>
+
+
